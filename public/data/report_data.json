@@ -1,0 +1,858 @@
+{
+  "meta": {
+    "title": "Campus Placements and Salary Distribution Analysis",
+    "sourceTitle": "Factors Affecting Campus Placement",
+    "sourcePlatform": "Kaggle (publicly available dataset contributed by Ben Roshan)",
+    "institutionNote": "The specific university or campus is unspecified in the public source dataset.",
+    "rawShape": [
+      215,
+      15
+    ],
+    "cleanShape": [
+      215,
+      14
+    ],
+    "rawColumns": [
+      "sl_no",
+      "gender",
+      "ssc_p",
+      "ssc_b",
+      "hsc_p",
+      "hsc_b",
+      "hsc_s",
+      "degree_p",
+      "degree_t",
+      "workex",
+      "etest_p",
+      "specialisation",
+      "mba_p",
+      "status",
+      "salary"
+    ],
+    "cleanColumns": [
+      "gender",
+      "ssc_p",
+      "ssc_b",
+      "hsc_p",
+      "hsc_b",
+      "hsc_s",
+      "degree_p",
+      "degree_t",
+      "workex",
+      "etest_p",
+      "specialisation",
+      "mba_p",
+      "status",
+      "salary"
+    ],
+    "rawHead": [
+      {
+        "sl_no": "1",
+        "gender": "M",
+        "ssc_p": "67.00",
+        "ssc_b": "Others",
+        "hsc_p": "91.00",
+        "hsc_b": "Others",
+        "hsc_s": "Commerce",
+        "degree_p": "58.00",
+        "degree_t": "Sci&Tech",
+        "workex": "No",
+        "etest_p": "55",
+        "specialisation": "Mkt&HR",
+        "mba_p": "58.8",
+        "status": "Placed",
+        "salary": "270000"
+      },
+      {
+        "sl_no": "2",
+        "gender": "M",
+        "ssc_p": "79.33",
+        "ssc_b": "Central",
+        "hsc_p": "78.33",
+        "hsc_b": "Others",
+        "hsc_s": "Science",
+        "degree_p": "77.48",
+        "degree_t": "Sci&Tech",
+        "workex": "Yes",
+        "etest_p": "86.5",
+        "specialisation": "Mkt&Fin",
+        "mba_p": "66.28",
+        "status": "Placed",
+        "salary": "200000"
+      },
+      {
+        "sl_no": "3",
+        "gender": "M",
+        "ssc_p": "65.00",
+        "ssc_b": "Central",
+        "hsc_p": "68.00",
+        "hsc_b": "Central",
+        "hsc_s": "Arts",
+        "degree_p": "64.00",
+        "degree_t": "Comm&Mgmt",
+        "workex": "No",
+        "etest_p": "75",
+        "specialisation": "Mkt&Fin",
+        "mba_p": "57.8",
+        "status": "Placed",
+        "salary": "250000"
+      },
+      {
+        "sl_no": "4",
+        "gender": "M",
+        "ssc_p": "56.00",
+        "ssc_b": "Central",
+        "hsc_p": "52.00",
+        "hsc_b": "Central",
+        "hsc_s": "Science",
+        "degree_p": "52.00",
+        "degree_t": "Sci&Tech",
+        "workex": "No",
+        "etest_p": "66",
+        "specialisation": "Mkt&HR",
+        "mba_p": "59.43",
+        "status": "Not Placed",
+        "salary": ""
+      },
+      {
+        "sl_no": "5",
+        "gender": "M",
+        "ssc_p": "85.80",
+        "ssc_b": "Central",
+        "hsc_p": "73.60",
+        "hsc_b": "Central",
+        "hsc_s": "Commerce",
+        "degree_p": "73.30",
+        "degree_t": "Comm&Mgmt",
+        "workex": "No",
+        "etest_p": "96.8",
+        "specialisation": "Mkt&Fin",
+        "mba_p": "55.5",
+        "status": "Placed",
+        "salary": "425000"
+      }
+    ],
+    "cleanHead": [
+      {
+        "gender": "M",
+        "ssc_p": 67.0,
+        "ssc_b": "Others",
+        "hsc_p": 91.0,
+        "hsc_b": "Others",
+        "hsc_s": "Commerce",
+        "degree_p": 58.0,
+        "degree_t": "Sci&Tech",
+        "workex": "No",
+        "etest_p": 55.0,
+        "specialisation": "Mkt&HR",
+        "mba_p": 58.8,
+        "status": "Placed",
+        "salary": 270000.0
+      },
+      {
+        "gender": "M",
+        "ssc_p": 79.33,
+        "ssc_b": "Central",
+        "hsc_p": 78.33,
+        "hsc_b": "Others",
+        "hsc_s": "Science",
+        "degree_p": 77.48,
+        "degree_t": "Sci&Tech",
+        "workex": "Yes",
+        "etest_p": 86.5,
+        "specialisation": "Mkt&Fin",
+        "mba_p": 66.28,
+        "status": "Placed",
+        "salary": 200000.0
+      },
+      {
+        "gender": "M",
+        "ssc_p": 65.0,
+        "ssc_b": "Central",
+        "hsc_p": 68.0,
+        "hsc_b": "Central",
+        "hsc_s": "Arts",
+        "degree_p": 64.0,
+        "degree_t": "Comm&Mgmt",
+        "workex": "No",
+        "etest_p": 75.0,
+        "specialisation": "Mkt&Fin",
+        "mba_p": 57.8,
+        "status": "Placed",
+        "salary": 250000.0
+      },
+      {
+        "gender": "M",
+        "ssc_p": 56.0,
+        "ssc_b": "Central",
+        "hsc_p": 52.0,
+        "hsc_b": "Central",
+        "hsc_s": "Science",
+        "degree_p": 52.0,
+        "degree_t": "Sci&Tech",
+        "workex": "No",
+        "etest_p": 66.0,
+        "specialisation": "Mkt&HR",
+        "mba_p": 59.43,
+        "status": "Not Placed",
+        "salary": null
+      },
+      {
+        "gender": "M",
+        "ssc_p": 85.8,
+        "ssc_b": "Central",
+        "hsc_p": 73.6,
+        "hsc_b": "Central",
+        "hsc_s": "Commerce",
+        "degree_p": 73.3,
+        "degree_t": "Comm&Mgmt",
+        "workex": "No",
+        "etest_p": 96.8,
+        "specialisation": "Mkt&Fin",
+        "mba_p": 55.5,
+        "status": "Placed",
+        "salary": 425000.0
+      }
+    ]
+  },
+  "overall": {
+    "total": 215,
+    "placedCount": 148,
+    "notPlacedCount": 67,
+    "placedPct": 68.84,
+    "notPlacedPct": 31.16
+  },
+  "placementByGroup": {
+    "gender": {
+      "label": "Gender",
+      "items": [
+        {
+          "category": "F",
+          "students": 76,
+          "placed": 48,
+          "notPlaced": 28,
+          "placedPct": 63.16,
+          "smallSample": false
+        },
+        {
+          "category": "M",
+          "students": 139,
+          "placed": 100,
+          "notPlaced": 39,
+          "placedPct": 71.94,
+          "smallSample": false
+        }
+      ]
+    },
+    "workex": {
+      "label": "Work Experience",
+      "items": [
+        {
+          "category": "No",
+          "students": 141,
+          "placed": 84,
+          "notPlaced": 57,
+          "placedPct": 59.57,
+          "smallSample": false
+        },
+        {
+          "category": "Yes",
+          "students": 74,
+          "placed": 64,
+          "notPlaced": 10,
+          "placedPct": 86.49,
+          "smallSample": false
+        }
+      ]
+    },
+    "specialisation": {
+      "label": "MBA Specialisation",
+      "items": [
+        {
+          "category": "Mkt&Fin",
+          "students": 120,
+          "placed": 95,
+          "notPlaced": 25,
+          "placedPct": 79.17,
+          "smallSample": false
+        },
+        {
+          "category": "Mkt&HR",
+          "students": 95,
+          "placed": 53,
+          "notPlaced": 42,
+          "placedPct": 55.79,
+          "smallSample": false
+        }
+      ]
+    },
+    "degree_t": {
+      "label": "Degree Type",
+      "items": [
+        {
+          "category": "Comm&Mgmt",
+          "students": 145,
+          "placed": 102,
+          "notPlaced": 43,
+          "placedPct": 70.34,
+          "smallSample": false
+        },
+        {
+          "category": "Others",
+          "students": 11,
+          "placed": 5,
+          "notPlaced": 6,
+          "placedPct": 45.45,
+          "smallSample": true
+        },
+        {
+          "category": "Sci&Tech",
+          "students": 59,
+          "placed": 41,
+          "notPlaced": 18,
+          "placedPct": 69.49,
+          "smallSample": false
+        }
+      ]
+    },
+    "ssc_b": {
+      "label": "10th Board",
+      "items": [
+        {
+          "category": "Central",
+          "students": 116,
+          "placed": 78,
+          "notPlaced": 38,
+          "placedPct": 67.24,
+          "smallSample": false
+        },
+        {
+          "category": "Others",
+          "students": 99,
+          "placed": 70,
+          "notPlaced": 29,
+          "placedPct": 70.71,
+          "smallSample": false
+        }
+      ]
+    },
+    "hsc_b": {
+      "label": "12th Board",
+      "items": [
+        {
+          "category": "Central",
+          "students": 84,
+          "placed": 57,
+          "notPlaced": 27,
+          "placedPct": 67.86,
+          "smallSample": false
+        },
+        {
+          "category": "Others",
+          "students": 131,
+          "placed": 91,
+          "notPlaced": 40,
+          "placedPct": 69.47,
+          "smallSample": false
+        }
+      ]
+    },
+    "hsc_s": {
+      "label": "12th Stream",
+      "items": [
+        {
+          "category": "Arts",
+          "students": 11,
+          "placed": 6,
+          "notPlaced": 5,
+          "placedPct": 54.55,
+          "smallSample": true
+        },
+        {
+          "category": "Commerce",
+          "students": 113,
+          "placed": 79,
+          "notPlaced": 34,
+          "placedPct": 69.91,
+          "smallSample": false
+        },
+        {
+          "category": "Science",
+          "students": 91,
+          "placed": 63,
+          "notPlaced": 28,
+          "placedPct": 69.23,
+          "smallSample": false
+        }
+      ]
+    }
+  },
+  "academicScores": [
+    {
+      "column": "ssc_p",
+      "label": "10th (SSC)",
+      "placedMean": 71.72,
+      "notPlacedMean": 57.54,
+      "gap": 14.18,
+      "stdDev": 10.83,
+      "standardisedGap": 1.31,
+      "placedBox": {
+        "min": 49.0,
+        "whiskerLow": 49.0,
+        "q1": 65.0,
+        "median": 72.5,
+        "q3": 78.12,
+        "whiskerHigh": 89.4,
+        "max": 89.4,
+        "mean": 71.72,
+        "outliers": []
+      },
+      "notPlacedBox": {
+        "min": 40.89,
+        "whiskerLow": 40.89,
+        "q1": 52.0,
+        "median": 56.28,
+        "q3": 63.0,
+        "whiskerHigh": 77.8,
+        "max": 77.8,
+        "mean": 57.54,
+        "outliers": []
+      }
+    },
+    {
+      "column": "hsc_p",
+      "label": "12th (HSC)",
+      "placedMean": 69.93,
+      "notPlacedMean": 58.4,
+      "gap": 11.53,
+      "stdDev": 10.9,
+      "standardisedGap": 1.06,
+      "placedBox": {
+        "min": 50.83,
+        "whiskerLow": 50.83,
+        "q1": 63.0,
+        "median": 68.0,
+        "q3": 75.25,
+        "whiskerHigh": 92.0,
+        "max": 97.7,
+        "mean": 69.93,
+        "outliers": [
+          97.0,
+          97.7
+        ]
+      },
+      "notPlacedBox": {
+        "min": 37.0,
+        "whiskerLow": 37.0,
+        "q1": 51.0,
+        "median": 60.33,
+        "q3": 64.0,
+        "whiskerHigh": 82.0,
+        "max": 82.0,
+        "mean": 58.4,
+        "outliers": []
+      }
+    },
+    {
+      "column": "degree_p",
+      "label": "Degree",
+      "placedMean": 68.74,
+      "notPlacedMean": 61.13,
+      "gap": 7.61,
+      "stdDev": 7.36,
+      "standardisedGap": 1.03,
+      "placedBox": {
+        "min": 56.0,
+        "whiskerLow": 56.0,
+        "q1": 65.0,
+        "median": 68.0,
+        "q3": 72.42,
+        "whiskerHigh": 83.0,
+        "max": 91.0,
+        "mean": 68.74,
+        "outliers": [
+          84.0,
+          85.0,
+          91.0
+        ]
+      },
+      "notPlacedBox": {
+        "min": 50.0,
+        "whiskerLow": 50.0,
+        "q1": 57.0,
+        "median": 61.0,
+        "q3": 65.0,
+        "whiskerHigh": 74.0,
+        "max": 79.0,
+        "mean": 61.13,
+        "outliers": [
+          77.5,
+          79.0
+        ]
+      }
+    },
+    {
+      "column": "etest_p",
+      "label": "Employability Test",
+      "placedMean": 73.24,
+      "notPlacedMean": 69.59,
+      "gap": 3.65,
+      "stdDev": 13.28,
+      "standardisedGap": 0.27,
+      "placedBox": {
+        "min": 50.0,
+        "whiskerLow": 50.0,
+        "q1": 60.0,
+        "median": 72.0,
+        "q3": 85.0,
+        "whiskerHigh": 98.0,
+        "max": 98.0,
+        "mean": 73.24,
+        "outliers": []
+      },
+      "notPlacedBox": {
+        "min": 50.0,
+        "whiskerLow": 50.0,
+        "q1": 60.0,
+        "median": 67.0,
+        "q3": 76.5,
+        "whiskerHigh": 97.0,
+        "max": 97.0,
+        "mean": 69.59,
+        "outliers": []
+      }
+    },
+    {
+      "column": "mba_p",
+      "label": "MBA",
+      "placedMean": 62.58,
+      "notPlacedMean": 61.61,
+      "gap": 0.97,
+      "stdDev": 5.83,
+      "standardisedGap": 0.17,
+      "placedBox": {
+        "min": 52.38,
+        "whiskerLow": 52.38,
+        "q1": 57.77,
+        "median": 62.25,
+        "q3": 66.76,
+        "whiskerHigh": 77.89,
+        "max": 77.89,
+        "mean": 62.58,
+        "outliers": []
+      },
+      "notPlacedBox": {
+        "min": 51.21,
+        "whiskerLow": 51.21,
+        "q1": 58.48,
+        "median": 60.69,
+        "q3": 65.41,
+        "whiskerHigh": 75.71,
+        "max": 75.71,
+        "mean": 61.61,
+        "outliers": []
+      }
+    }
+  ],
+  "salaryAnalysis": {
+    "describe": {
+      "count": 148,
+      "mean": 288655,
+      "meanLakh": 2.89,
+      "stdLakh": 0.93,
+      "minLakh": 2.0,
+      "q1Lakh": 2.4,
+      "median": 265000,
+      "medianLakh": 2.65,
+      "q3Lakh": 3.0,
+      "max": 940000,
+      "maxLakh": 9.4
+    },
+    "histogram": [
+      {
+        "binLabel": "2.00\u20132.62L",
+        "fromLakh": 2.0,
+        "toLakh": 2.62,
+        "count": 72
+      },
+      {
+        "binLabel": "2.62\u20133.23L",
+        "fromLakh": 2.62,
+        "toLakh": 3.23,
+        "count": 49
+      },
+      {
+        "binLabel": "3.23\u20133.85L",
+        "fromLakh": 3.23,
+        "toLakh": 3.85,
+        "count": 12
+      },
+      {
+        "binLabel": "3.85\u20134.47L",
+        "fromLakh": 3.85,
+        "toLakh": 4.47,
+        "count": 8
+      },
+      {
+        "binLabel": "4.47\u20135.08L",
+        "fromLakh": 4.47,
+        "toLakh": 5.08,
+        "count": 4
+      },
+      {
+        "binLabel": "5.08\u20135.70L",
+        "fromLakh": 5.08,
+        "toLakh": 5.7,
+        "count": 0
+      },
+      {
+        "binLabel": "5.70\u20136.32L",
+        "fromLakh": 5.7,
+        "toLakh": 6.32,
+        "count": 0
+      },
+      {
+        "binLabel": "6.32\u20136.93L",
+        "fromLakh": 6.32,
+        "toLakh": 6.93,
+        "count": 2
+      },
+      {
+        "binLabel": "6.93\u20137.55L",
+        "fromLakh": 6.93,
+        "toLakh": 7.55,
+        "count": 0
+      },
+      {
+        "binLabel": "7.55\u20138.17L",
+        "fromLakh": 7.55,
+        "toLakh": 8.17,
+        "count": 0
+      },
+      {
+        "binLabel": "8.17\u20138.78L",
+        "fromLakh": 8.17,
+        "toLakh": 8.78,
+        "count": 0
+      },
+      {
+        "binLabel": "8.78\u20139.40L",
+        "fromLakh": 8.78,
+        "toLakh": 9.4,
+        "count": 1
+      }
+    ],
+    "groups": {
+      "gender": {
+        "label": "Gender",
+        "items": [
+          {
+            "category": "F",
+            "count": 48,
+            "mean": 267292,
+            "median": 250000,
+            "meanLakh": 2.67,
+            "medianLakh": 2.5
+          },
+          {
+            "category": "M",
+            "count": 100,
+            "mean": 298910,
+            "median": 270000,
+            "meanLakh": 2.99,
+            "medianLakh": 2.7
+          }
+        ]
+      },
+      "workex": {
+        "label": "Work Experience",
+        "items": [
+          {
+            "category": "No",
+            "count": 84,
+            "mean": 277524,
+            "median": 262000,
+            "meanLakh": 2.78,
+            "medianLakh": 2.62
+          },
+          {
+            "category": "Yes",
+            "count": 64,
+            "mean": 303266,
+            "median": 267500,
+            "meanLakh": 3.03,
+            "medianLakh": 2.67
+          }
+        ]
+      },
+      "specialisation": {
+        "label": "MBA Specialisation",
+        "items": [
+          {
+            "category": "Mkt&Fin",
+            "count": 95,
+            "mean": 298853,
+            "median": 270000,
+            "meanLakh": 2.99,
+            "medianLakh": 2.7
+          },
+          {
+            "category": "Mkt&HR",
+            "count": 53,
+            "mean": 270377,
+            "median": 255000,
+            "meanLakh": 2.7,
+            "medianLakh": 2.55
+          }
+        ]
+      },
+      "degree_t": {
+        "label": "Degree Type",
+        "items": [
+          {
+            "category": "Comm&Mgmt",
+            "count": 102,
+            "mean": 278627,
+            "median": 260000,
+            "meanLakh": 2.79,
+            "medianLakh": 2.6
+          },
+          {
+            "category": "Others",
+            "count": 5,
+            "mean": 280400,
+            "median": 252000,
+            "meanLakh": 2.8,
+            "medianLakh": 2.52
+          },
+          {
+            "category": "Sci&Tech",
+            "count": 41,
+            "mean": 314610,
+            "median": 275000,
+            "meanLakh": 3.15,
+            "medianLakh": 2.75
+          }
+        ]
+      }
+    },
+    "correlationMatrix": [
+      {
+        "variable": "ssc_p",
+        "ssc_p": 1.0,
+        "hsc_p": 0.29,
+        "degree_p": 0.38,
+        "etest_p": 0.32,
+        "mba_p": 0.43,
+        "salary": 0.04
+      },
+      {
+        "variable": "hsc_p",
+        "ssc_p": 0.29,
+        "hsc_p": 1.0,
+        "degree_p": 0.22,
+        "etest_p": 0.28,
+        "mba_p": 0.33,
+        "salary": 0.08
+      },
+      {
+        "variable": "degree_p",
+        "ssc_p": 0.38,
+        "hsc_p": 0.22,
+        "degree_p": 1.0,
+        "etest_p": 0.22,
+        "mba_p": 0.49,
+        "salary": -0.02
+      },
+      {
+        "variable": "etest_p",
+        "ssc_p": 0.32,
+        "hsc_p": 0.28,
+        "degree_p": 0.22,
+        "etest_p": 1.0,
+        "mba_p": 0.28,
+        "salary": 0.18
+      },
+      {
+        "variable": "mba_p",
+        "ssc_p": 0.43,
+        "hsc_p": 0.33,
+        "degree_p": 0.49,
+        "etest_p": 0.28,
+        "mba_p": 1.0,
+        "salary": 0.18
+      },
+      {
+        "variable": "salary",
+        "ssc_p": 0.04,
+        "hsc_p": 0.08,
+        "degree_p": -0.02,
+        "etest_p": 0.18,
+        "mba_p": 0.18,
+        "salary": 1.0
+      }
+    ]
+  },
+  "describeSummary": {
+    "ssc_p": {
+      "count": 215,
+      "mean": 67.3,
+      "std": 10.83,
+      "min": 40.89,
+      "p25": 60.6,
+      "p50": 67.0,
+      "p75": 75.7,
+      "max": 89.4
+    },
+    "hsc_p": {
+      "count": 215,
+      "mean": 66.33,
+      "std": 10.9,
+      "min": 37.0,
+      "p25": 60.9,
+      "p50": 65.0,
+      "p75": 73.0,
+      "max": 97.7
+    },
+    "degree_p": {
+      "count": 215,
+      "mean": 66.37,
+      "std": 7.36,
+      "min": 50.0,
+      "p25": 61.0,
+      "p50": 66.0,
+      "p75": 72.0,
+      "max": 91.0
+    },
+    "etest_p": {
+      "count": 215,
+      "mean": 72.1,
+      "std": 13.28,
+      "min": 50.0,
+      "p25": 60.0,
+      "p50": 71.0,
+      "p75": 83.5,
+      "max": 98.0
+    },
+    "mba_p": {
+      "count": 215,
+      "mean": 62.28,
+      "std": 5.83,
+      "min": 51.21,
+      "p25": 57.95,
+      "p50": 62.0,
+      "p75": 66.25,
+      "max": 77.89
+    },
+    "salary": {
+      "count": 148,
+      "mean": 288655.41,
+      "std": 93457.45,
+      "min": 200000.0,
+      "p25": 240000.0,
+      "p50": 265000.0,
+      "p75": 300000.0,
+      "max": 940000.0
+    }
+  }
+}

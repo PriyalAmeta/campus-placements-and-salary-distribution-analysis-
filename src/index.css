@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --color-acid: #E2FF00;
+  --color-acid-hover: #D4F000;
+  --color-ink: #0B0B0B;
+  --color-body: #111111;
+  --color-paper: #FFFFFF;
+  --color-editorial: #F8F7F4;
+  --color-amber-chart: #E89E54;
+  --color-amber-deep: #C97626;
+  --color-charcoal-chart: #24292F;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color: var(--color-ink);
+    background-color: var(--color-paper);
+  }
+
+  body {
+    color: var(--color-body);
+    font-weight: 500;
+  }
+}
+
+/* Custom black pixel cursor active strictly on desktop pointer devices */
+@media (pointer: fine) {
+  body,
+  body * {
+    cursor: none !important;
+  }
+}
+
+/* Subtle levitating animation exclusively for the Hero heading */
+@keyframes heroFloat {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+.hero-levitate {
+  animation: heroFloat 5.5s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-levitate {
+    animation: none;
+  }
+}
+
+/* Bold, clean editorial italic for the centered Hero title */
+.font-editorial-italic {
+  font-family: var(--font-serif);
+  font-weight: 700;
+  font-style: italic;
+}
+
+/* Bold tight-tracked neo-grotesque heading modeled on the Vástago Grotesk reference */
+.font-report-heading {
+  font-family: var(--font-sans);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  color: var(--color-ink);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}

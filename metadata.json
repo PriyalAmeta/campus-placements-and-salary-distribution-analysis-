@@ -1,0 +1,6 @@
+{
+  "name": "Campus Placements and Salary Distribution Analysis",
+  "description": "An interactive academic project portfolio and exploratory data analysis report examining campus placement rates, academic performance gaps, and salary distributions across 215 student records.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,35 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment secrets
+.env
+.env.local
+.env.*.local
+
+# Google AI Studio metadata
+.aistudio/
+
+# Local project backups
+.backup/
+
+# Unused AI Studio export assets
+public/assets/aistudio/*
+!public/assets/aistudio/845832373793806221_4bec3a04.jpg
+
+# Unused Bun lockfile (this project uses npm)
+bun.lock
